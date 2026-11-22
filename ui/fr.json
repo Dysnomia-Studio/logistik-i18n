@@ -1,5 +1,4 @@
 {
-  "train-number-format": "N°{{trainNumber}}",
   "train-type-freight": "Fret",
   "train-type-passenger": "Passager",
   "money-format": "{{amount}}$",
