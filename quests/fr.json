@@ -1,6 +1,8 @@
 {
-  "build-railway-between-two-cities-title": "Construire une ligne ferroviaire directe reliant {{fromStation}} à {{toStation}}",
-  "build-railway-between-two-cities-description": "On constate une augmentation des échanges de marchandises entre <station>{{fromStation}}</station> et <station>{{toStation}}</station> ; la construction d'une ligne ferroviaire directe reliant ces deux villes et la mise en place d'une ligne de <important>fret directe</important> pourraient s'avérer très rentables !",
+  "build-freight-line-between-two-cities-title": "Construire une ligne de marchandises reliant {{fromStation}} à {{toStation}}",
+  "build-freight-line-between-two-cities-description": "On constate une augmentation des échanges de marchandises entre <station>{{fromStation}}</station> et <station>{{toStation}}</station>; la construction d'une <important>ligne de fret</important> pourrait s'avérer très rentable ! Elle doit relier directement ces deux villes, ou les relier indirectement sans s'arrêter dans aucune ville intermédiaire.",
+  "build-passenger-line-between-two-cities-title": "Construire une ligne de voyageurs entre {{fromStation}} et {{toStation}}",
+  "build-passenger-line-between-two-cities-description": "On constate une augmentation du trafic touristique entre <station>{{fromStation}}</station> et <station>{{toStation}}</station>; la construction d'une <important>ligne de voyageurs</important> pourrait s'avérer utile ! Elle doit relier directement ces deux villes, ou bien les relier indirectement sans s'arrêter dans aucune ville intermédiaire.",
   "modifiers-header": "Modificateurs",
   "modifiers-revenues-between-those-stations": "x{{modifier}} (revenu entre ces gares)",
   "no-selected-quest": "Aucune quête selectionnée",
