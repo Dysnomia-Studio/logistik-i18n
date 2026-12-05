@@ -58,5 +58,7 @@
   "stats-timefilter-180-days": "Derniers 180 jours",
   "stats-timefilter-30-days": "Derniers 30 jours",
   "stats-timefilter-7-days": "Derniers 7 jours",
-  "stats-timefilter-24-hours": "Dernières 24 heures"
+  "stats-timefilter-24-hours": "Dernières 24 heures",
+  "train-planner-stop": "S'arrête ici",
+  "train-planner-no-stop": "Ne s'arrête pas ici"
 }

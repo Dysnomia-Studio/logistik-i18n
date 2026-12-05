@@ -12,8 +12,8 @@ This repo contains translations of Logistik, you can find the game on [Steam](ht
 
  |	Language |	Percentage |	toolbelt |	ui |
  |	--- |	--- |	--- |	--- |
- |	English |	100% |	10/10 |	60/60 |
- |	Francais |	100% |	10/10 |	60/60 |
+ |	English |	100% |	10/10 |	62/62 |
+ |	Francais |	100% |	10/10 |	62/62 |
 
 
 ## How to contribute ?
