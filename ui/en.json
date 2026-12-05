@@ -50,5 +50,13 @@
   "game-over-popup-text-demo-wishlist": "Thank you for playing this demo! Don't forget to share it with your friends and <important>💖 Wishlist on Steam</important>!",
   "tool-helper-press-escape-to-quit": "Press <kbd>Escape</kbd> to quit this tool.",
   "tool-helper-press-right-click": " <kbd>Right-click</kbd> to apply changes.",
-  "splashscreen-message": "Made with 💖 by Elanis, with human hands only"
+  "splashscreen-message": "Made with 💖 by Elanis, with human hands only",
+  "stats-datetime-format": "Day {{day}} {{hour}}:00",
+  "stats-datasets-money": "Money",
+  "stats-timefilter-all-time": "All Time",
+  "stats-timefilter-365-days": "Last 365 days",
+  "stats-timefilter-180-days": "Last 180 days",
+  "stats-timefilter-30-days": "Last 30 days",
+  "stats-timefilter-7-days": "Last 7 days",
+  "stats-timefilter-24-hours": "Last 24 hours"
 }
