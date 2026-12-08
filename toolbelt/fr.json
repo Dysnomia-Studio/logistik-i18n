@@ -1,12 +1,12 @@
 {
-  "destroy": "Détruire",
-  "doublerailwayupgrader": "Doubler le nombre de rails",
-  "forest": "Forêt",
-  "plannercreate": "Planifier un train",
-  "plannerlist": "Liste des trains planifiés",
-  "railway": "Rail",
-  "river": "Rivière",
-  "station": "Gare",
-  "water": "Plan d'eau",
-  "wheatfield": "Champ de blé"
+    "destroy": "Détruire",
+    "doublerailwayupgrader": "Doubler le nombre de rails",
+    "forest": "Forêt",
+    "plannercreate": "Planifier un train",
+    "plannerlist": "Liste des trains planifiés",
+    "railway": "Rail",
+    "river": "Rivière",
+    "station": "Gare",
+    "water": "Plan d'eau",
+    "wheatfield": "Champ de blé"
 }
